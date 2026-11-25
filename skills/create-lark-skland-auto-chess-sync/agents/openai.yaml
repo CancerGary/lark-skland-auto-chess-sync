@@ -1,0 +1,4 @@
+interface:
+  display_name: "卫戍协议飞书签名同步"
+  short_description: "配置森空岛战绩到飞书动态签名的同步，验证槽位后再选择定时任务"
+  default_prompt: "使用 $create-lark-skland-auto-chess-sync 帮我配置卫戍协议战绩同步到飞书签名，成功后再问我是否设置定时任务。"

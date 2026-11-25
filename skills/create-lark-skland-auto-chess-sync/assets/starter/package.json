@@ -1,0 +1,11 @@
+{
+  "name": "lark-skland-auto-chess-sync",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "sync": "node sync.mjs",
+    "preview": "node sync.mjs --dry-run",
+    "test": "node --test sync.test.mjs"
+  }
+}
